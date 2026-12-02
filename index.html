@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wesley Opportunity Autofill Privacy Policy</title>
+<meta name="description" content="How the Wesley Opportunity Autofill Chrome extension handles data.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d2430;
+    --muted: #5b6575;
+    --rule: #e3e7ee;
+    --accent: #1f5fbf;
+    --card: #f6f8fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161c;
+      --text: #e6eaf0;
+      --muted: #9aa4b2;
+      --rule: #2a313b;
+      --accent: #7fb0ff;
+      --card: #1a2029;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 0 0 10px; }
+  code { font: 0.92em ui-monospace, SFMono-Regular, Menlo, monospace; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .summary { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 16px 18px; }
+  .summary p:last-child { margin-bottom: 0; }
+  footer { color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Wesley Opportunity Autofill Privacy Policy</h1>
+  <p class="meta">Effective December 2, 2026 · Contact <a href="mailto:developer@sfaiconsultants.com">developer@sfaiconsultants.com</a></p>
+
+  <div class="summary">
+    <p><strong>In short.</strong> The extension copies a Salesforce Opportunity's details into a form that a Wesley Financial Group staff member opens. The data stays in that staff member's browser. The extension sends nothing to us or to anyone else, and it never submits a form for the staff member.</p>
+  </div>
+
+  <h2>What the extension does</h2>
+  <p>Wesley Opportunity Autofill is a private tool for Wesley Financial Group staff. When a staff member clicks a Fill button on a Salesforce Opportunity, the extension copies the Opportunity's details into a form the staff member opens on one of these sites:</p>
+  <ul>
+    <li>the RFFC seller portal (<code>rffc.biz</code>)</li>
+    <li>Equity Sales Finance (<code>equitysalesfinance.com</code>)</li>
+    <li>the LendingUSA merchant portal (<code>lendingusa.com</code>)</li>
+    <li>Wesley's Calendly Welcome Call booking page (<code>calendly.com</code>)</li>
+    <li>Wesley's REPAY payment portal (<code>wesley.repay.io</code>)</li>
+  </ul>
+  <p>The staff member checks every filled field and submits the form. The extension never submits a form, books a call or takes a payment.</p>
+
+  <h2>What data the extension handles</h2>
+  <p>The extension reads this information from the Salesforce Opportunity the staff member is viewing:</p>
+  <ul>
+    <li><strong>Personal information</strong> about the client and any co-owner: name, date of birth, mailing address, phone numbers and email address.</li>
+    <li><strong>Contract figures:</strong> sales price and down payment.</li>
+    <li><strong>Salesforce record details:</strong> the Opportunity and timeshare record ids and the timeshare name.</li>
+  </ul>
+  <p>It also handles a <strong>lock password</strong> that the staff member sets so the extension can be locked on a shared computer.</p>
+  <p>The extension does not read or fill Social Security numbers, income, employment, bank account or card numbers.</p>
+
+  <h2>How the data is used and stored</h2>
+  <ul>
+    <li>Opportunity data is used only to fill the form the staff member chose, in the same browser, after they click Fill.</li>
+    <li>While that form opens, the data is held in the browser's session storage. It is removed once the form is filled, ignored after 10 minutes, and cleared when the browser closes.</li>
+    <li>When an Opportunity has more than one timeshare, the staff member's choice is kept in session storage until the browser closes.</li>
+    <li>The password is never stored as typed. Only a salted, one-way PBKDF2-SHA-256 hash is kept in the browser's local storage. After an unlock, the extension stays unlocked for 15 minutes, tracked in session storage.</li>
+    <li>The extension remembers the address of the staff member's Salesforce site in local storage, so it can open their Opportunities list. This holds no client data.</li>
+  </ul>
+
+  <h2>Network requests</h2>
+  <p>The only requests the extension makes itself go to the Salesforce site the staff member is already signed in to. They read the Opportunity's related timeshare and co-owner records, using the staff member's existing Salesforce session.</p>
+  <p>The extension sends no data to SFAI, to Wesley Financial Group or to any other server. It has no analytics, no tracking and no remote code.</p>
+  <p>Filled data reaches RFFC, Equity Sales Finance, LendingUSA, Calendly or REPAY only when the staff member submits that site's form. Each of those sites' own privacy policy then applies.</p>
+
+  <h2>Data sharing</h2>
+  <p>The extension does not sell, transfer or share data with anyone. It does not use data for any purpose other than filling the forms above, and it does not use data to determine creditworthiness.</p>
+
+  <h2>Data retention and deletion</h2>
+  <ul>
+    <li>Opportunity data is temporary and is removed as described above.</li>
+    <li>The password hash can be removed at any time with <strong>Settings → Reset the extension</strong>, or by removing the extension from Chrome.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The extension asks only for the Chrome permissions it needs to do the above: reading the Salesforce Opportunity in the active tab, opening or finding the form's tab, filling the form on the sites listed above, and storing the data described on this page.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the effective date above changes and the new policy is published at this same address.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or the data the extension handles: <a href="mailto:developer@sfaiconsultants.com">developer@sfaiconsultants.com</a></p>
+
+  <footer>Wesley Opportunity Autofill is a Chrome extension for Wesley Financial Group staff.</footer>
+</main>
+</body>
+</html>
